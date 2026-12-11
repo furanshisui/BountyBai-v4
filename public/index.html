@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbfcf6">
+  <meta name="description" content="Find flexible jobs and hire locally in Mati City, Davao Oriental.">
+  <title>BountyBai · Jobs in Mati City</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/maps.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="#" aria-label="BountyBai home">
+        <span class="brand-icon" data-icon="brand"></span>
+        <span>Bounty<span class="brand-accent">Bai</span></span>
+      </a>
+      <nav class="header-nav" aria-label="Main navigation">
+        <a class="nav-current" id="browse-link" href="#jobs" aria-current="page">Browse jobs</a>
+        <a href="#map" id="map-link">Explore map</a>
+        <button class="nav-link" id="how-button" type="button">How it works</button>
+      </nav>
+      <div class="header-actions" id="account-actions"></div>
+    </div>
+  </header>
+
+  <main class="shell main-shell" id="main" tabindex="-1">
+    <div id="browse-page">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-photo" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="hero-location"><span data-icon="pin"></span> Mati City, Davao Oriental</p>
+          <h1 id="hero-title">Good work.<br><span>Close to home.</span></h1>
+          <p class="hero-description">Find flexible jobs and hire locally in Mati City.</p>
+          <div class="hero-controls">
+            <div class="hero-modes" role="group" aria-label="What brings you here?">
+              <button type="button" id="find-mode" aria-controls="find-panel" aria-pressed="true">Find work</button>
+              <button type="button" id="hire-mode" aria-controls="hire-panel" aria-pressed="false">Hire locally</button>
+            </div>
+            <div id="find-panel">
+              <form class="search-bar" id="search-form" role="search">
+                <label class="search-field search-keyword">
+                  <span data-icon="search"></span>
+                  <span class="visually-hidden">Job title or keyword</span>
+                  <input id="search-keyword" type="search" placeholder="Job title or keyword" maxlength="100">
+                </label>
+                <button class="btn btn-primary search-submit" type="submit">Search jobs <span data-icon="arrow-right"></span></button>
+              </form>
+            </div>
+            <div class="hire-panel" id="hire-panel" hidden>
+              <p>Post a shift or project in Mati City with the schedule and pay so people nearby can apply.</p>
+              <button class="btn btn-primary" type="button" id="hero-post">Post a job <span data-icon="arrow-right"></span></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="category-section" aria-labelledby="category-title">
+        <div class="section-title">
+          <h2 id="category-title">Browse by category</h2>
+          <button class="text-button category-reset" id="all-categories" type="button">All categories <span data-icon="arrow-right"></span></button>
+        </div>
+        <div class="category-grid" id="categories" aria-label="Filter by job category"></div>
+      </section>
+
+      <section class="jobs-section" id="jobs" aria-labelledby="jobs-title">
+        <div class="section-title jobs-heading">
+          <div>
+            <h2 id="jobs-title">Available jobs</h2>
+            <p class="result-count" id="result-count" role="status">Loading local jobs…</p>
+          </div>
+          <div class="jobs-controls">
+            <label class="pay-filter">
+              <span data-icon="filter"></span>
+              <span class="visually-hidden">Payment type</span>
+              <select id="pay-filter" aria-label="Payment type">
+                <option value="">All payment types</option>
+                <option value="daily">Daily pay</option>
+                <option value="package">Package pay</option>
+              </select>
+              <span class="search-chevron" data-icon="chevron"></span>
+            </label>
+            <button class="btn btn-outline map-toggle" id="map-toggle" type="button" aria-controls="area-map" aria-expanded="false">
+              <span data-icon="map"></span> <span id="map-toggle-label">Show map</span>
+            </button>
+          </div>
+        </div>
+        <form class="jobs-search" id="jobs-search-form" role="search" aria-label="Search available jobs">
+          <label class="search-field search-keyword">
+            <span data-icon="search" aria-hidden="true"></span>
+            <span class="visually-hidden">Job title or keyword</span>
+            <input id="jobs-search-keyword" type="search" placeholder="Job title or keyword" maxlength="100">
+          </label>
+          <button class="btn btn-primary" id="jobs-search-submit" type="submit">Search</button>
+        </form>
+        <div class="active-filters" id="active-filters" hidden></div>
+        <div class="jobs-layout" id="jobs-layout">
+          <aside id="area-map" class="area-map-panel" aria-labelledby="area-map-title" hidden>
+            <div class="area-map-head">
+              <h3 id="area-map-title">Mati City map</h3>
+            </div>
+            <div id="map-content"></div>
+          </aside>
+          <div class="job-grid" id="job-results" aria-busy="true">
+            <div class="job-placeholder" aria-hidden="true"></div>
+            <div class="job-placeholder" aria-hidden="true"></div>
+            <div class="job-placeholder" aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <section class="profile-page" id="profile-page" hidden></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="wordmark" href="#" aria-label="BountyBai home">
+        <span class="brand-icon" data-icon="brand"></span>
+        <span>Bounty<span class="brand-accent">Bai</span></span>
+      </a>
+      <p>Local jobs in Mati City, Davao Oriental.</p>
+      <a class="text-button" href="#jobs">Browse jobs <span data-icon="arrow-right"></span></a>
+    </div>
+  </footer>
+
+  <dialog id="app-dialog" class="app-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-header">
+      <div class="dialog-heading">
+        <button class="text-button" id="back-dialog" type="button" hidden><span data-icon="arrow-left"></span> Back</button>
+        <h2 id="dialog-title"></h2>
+      </div>
+      <button class="icon-button" id="close-dialog" type="button" aria-label="Close dialog"><span data-icon="close"></span></button>
+    </div>
+    <p class="dialog-notice" id="dialog-notice" role="status" hidden></p>
+    <div id="dialog-body" class="dialog-body"></div>
+  </dialog>
+  <div class="toast" id="toast" role="status" hidden></div>
+</body>
+</html>
